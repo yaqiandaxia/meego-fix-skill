@@ -29,8 +29,8 @@ meegle auth login --host project.feishu.cn --device-code
 ### 2. 安装 MeegoFix 技能
 
 ```sh
-git clone https://github.com/yaqiandaxia/meego-fix.git
-cd meego-fix
+git clone https://github.com/yaqiandaxia/meego-fix-skill.git
+cd meego-fix-skill
 node install.mjs codex qoder
 ```
 
@@ -95,5 +95,5 @@ node install.mjs codex qoder
 
 1. 保留旧目录和 `data/` 备份，先安装并验证官方 `meegle`。同一空间和账号须沿用原始 Project Key、User Key，勿用显示名称代替。
 2. 在原仓库更新后复用原技能链接。换目录时确认条目指向新目录，并迁移本地状态。升级前结束进行中的认领。旧的 `meego bug ...` 和 `node install.mjs cli` 已停用。
-3. 新版不读取 `.env`，不要把旧文件复制到新目录。旧命令的链接只在确认指向旧版时移除。旧版源码可从 [94c37f5](https://github.com/yaqiandaxia/meego-fix/tree/94c37f54b7b9f20bab27e41c81de52ff7a13e3e4) 取回。
+3. 新版不读取 `.env`，不要把旧文件复制到新目录。旧命令的链接只在确认指向旧版时移除。旧版源码可从 [94c37f5](https://github.com/yaqiandaxia/meego-fix-skill/tree/94c37f54b7b9f20bab27e41c81de52ff7a13e3e4) 取回。
 4. 使用 `node --test` 运行离线测试。测试不登录飞书项目，不会发送评论。
