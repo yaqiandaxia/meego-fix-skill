@@ -63,12 +63,18 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 | --- | --- |
 | `MEEGO_PLUGIN_ID` | 飞书项目插件 ID |
 | `MEEGO_PLUGIN_SECRET` | 与插件 ID 配套的密钥 |
-| `MEEGO_USER_KEY` | 要查询和发表评论的飞书项目用户 Key |
+| `MEEGO_USER_KEY` | 当前登录账号的飞书项目用户 Key，见[获取 MEEGO_USER_KEY](#获取-meego_user_key) |
 | `MEEGO_PROJECT_KEY` | 目标空间的 Project Key |
 | `MEEGO_USER_NAME` | 上述用户在飞书项目中的姓名，用于核对身份 |
 | `MEEGO_PROJECT_SLUG` | 空间短名，例如空间地址为 `https://project.feishu.cn/demo/overview` 时填写 `demo` |
 
 工具从安装目录读取 `.env`。请勿提交或分享该文件、认领凭证和 `data/` 目录。
+
+### 获取 MEEGO_USER_KEY
+
+1. 登录[飞书项目](https://project.feishu.cn/)，单击页面左下角的个人头像，打开个人菜单。
+2. 在弹出菜单顶部，找到姓名旁边的**大头像，双击该头像**即可复制当前账号的 User Key。
+3. 打开安装目录中的 `.env`，将复制的值粘贴到 `MEEGO_USER_KEY=` 后面。将 `MEEGO_USER_NAME` 填为同一账号在飞书项目中显示的姓名，保存文件。
 
 ### 首次只读验证
 
